@@ -30,7 +30,7 @@
 3. **老用户升级后要手动确认一次作用域**：517 起新增搜狗输入法 `com.sohu.inputmethod.sogou.honor`，LSPosed 不会替你自动勾上，没勾的话「搜狗输入法净化」不生效。
 4. 打开「药师」，首页标题下看激活状态：绿点 = 已激活且作用域齐；黄点 = 已激活但有已装的目标没授权（或框架没连上）；红点 = 未激活。点问号看缺哪几个作用域。
 5. 玻璃线、安全组件、温控相关改完，用「重启作用域」（需 ROOT）重启对应宿主，或重启手机；安装器线改开关即时生效。
-6. **不要与 HonorLiquidGlassRestore、HonorInstallerPurify Honorhook 等模块同时启用**（功能重叠会导致钩子重复挂载）。迁移时先禁用并卸载旧模块。
+6. **不要与 HonorLiquidGlassRestore、HonorInstallerPurify、Honorhook 等模块同时启用**（功能重叠会导致钩子重复挂载）。迁移时先禁用并卸载旧模块。
 
 ## 主要功能
 
